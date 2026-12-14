@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Dữ liệu và bí mật: không đưa lên GitHub
+data/*
+!data/.gitkeep
+*.parquet
+*.csv
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
